@@ -6,9 +6,7 @@
 ***
 #### `Articles`
 - [Tutorial: Containerize a .NET console app](https://github.com/BaiGanio/BaiGanio/wiki/Tutorial:-Containerize-a-.NET-console-app)
-- [Don’t shoot yourself in the foot](https://medium.com/@2muchcoffee/angular-state-management-a-must-have-for-large-scale-angular-apps-8b98e5a761c7)
-- [State Management With NgRx](https://dzone.com/articles/angular-app-state-management-with-ngrx)
-- [Authentication with NgRx](https://mherman.org/blog/authentication-in-angular-with-ngrx/)
+- [Tutorial: Containerize a .NET Core API](hhttps://github.com/BaiGanio/BaiGanio/wiki/Tutorial:-Containerize-a-.NET-Core-API)
 ---
 Commands:
 - `ng new my-app --prefix pr`
