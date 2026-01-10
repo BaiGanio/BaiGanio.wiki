@@ -7,7 +7,7 @@
 #### `Articles`
 - [Tutorial: Containerize a .NET console app](https://github.com/BaiGanio/BaiGanio/wiki/Tutorial:-Containerize-a-.NET-console-app)
 - [Tutorial: Containerize a .NET Core API](https://github.com/BaiGanio/BaiGanio/wiki/Tutorial:-Containerize-a-.NET-Core-API)
-- [System Design Interview (Part I)]()
+- [System Design Interview (Part I)](https://github.com/BaiGanio/BaiGanio/wiki/System-Design-Interview-(Part-I))
 ---
 #### `Check Me 4 Workshops!`
 - [Local AI Multimodal Assistant (C# + Ollama)](https://github.com/BaiGanio/BaiGanio/wiki/CheckMe:-Local-AI-Multimodal-Assistant-(C%23---Ollama))
