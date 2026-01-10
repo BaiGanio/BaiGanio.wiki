@@ -95,10 +95,33 @@ Back-of-the-envelope estimation is a process which aims problem-solving than res
 </details>
 
 <details>
-  <summary><strong>CHAPTER XY: Back Of The Envelope Estimation</strong></summary>
+  <summary><strong>CHAPTER III: Framework For System Design Interviews</strong></summary>
 
+---
 
-#### 📘 END CHAPTER XY 
+In system design interviews, often the main goal is to simulate collaboration between colleagues on a real-life problem, where the goal is to be found a solution which meets the goals. Usually, there is no such thing like a perfect answer and no one is expecting to provide a solution within an hour. The main target it to be demonstrated design skills, defend the choices, respond to feedback, ask good questions etc.
+However, there is a common steps to follow, to be able to find the best possible solution for the timeframe.
+* #### Step 1: Understand the problem and establish a scope
+
+Often, in a rush of solving a problem, we jump straight to the design. This approach is very risky, as will always lead to a wrong design. On this stage, the most important skill is "how to gather needed information" - ask questions, make assumptions. This will help us for better understanding of the requirements. It's required we can write down our assumptions, so we can refer to them later. At this point questions like "What features we'll build", "How many users our system have", "What is the traffic volume" are all in handy and show knowledge and understanding.
+
+* #### Step 2 : Propose high level design
+
+At this stage, we should propose high-level design and reach an agreement with the interviewer on the solution. Here, one of the most important moments is to collaborate with the interviewer. Give initial blueprint for the design and ask for feedback, draw diagram with key components, do back of the envelope estimations to see if the design fit the requirements. Talk with the interviewer for a use cases, as this might help finding edge cases we didn't consider previously.
+
+* #### Step 3: Design deep dive
+
+Here, few things should be agreed already. The goal and the scope of the design, blueprint should be sketched out, feedback should be requested and some ideas should be pointed on which areas could we deep dive next. At this stage is all about an agreement with the interviewer on which components should focus. Here is no right answer which component should be prioritized, as this depends on the seniority of the candidate. For example: for an URL shortenen, interesting deep dive could be the hash function which shortens the URL, but for a chat system - latency and online/offline statuses.
+
+* #### Step 4: Wrap up
+
+In this final step the interviewer might ask few follownig questions like to identify system bottlenecks and to propose refinements, it's good idea to give back a quick recap of the design, as well as topics lile system failure and network latency, or like how to handle scale from 1 million to 10 million of users. (Maybe to repeat Chapter I about 10 times....)
+
+* #### Final notes
+
+Always ask questions - either for clarifications and feedback, either to help yourself understand the requirements better. Do not rush into design, bounce ideas with the interviewer as teammate. Be prepared and never give up.
+
+#### 📘 END CHAPTER III 
 <strong>[⬆️ Back to Top](#top)</strong>
 
 ---
