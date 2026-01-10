@@ -1,3 +1,4 @@
+[[Home|Home]]
 # local-ai
 # Local AI Multimodal Assistant (C# + Ollama)
 
