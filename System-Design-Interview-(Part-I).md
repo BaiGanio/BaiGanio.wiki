@@ -129,12 +129,50 @@ Always ask questions - either for clarifications and feedback, either to help yo
 </details>
 
 <details>
-  <summary><strong>CHAPTER Y: N/A</strong></summary>
+  <summary><strong>CHAPTER IV: Design A Rate Limiter</strong></summary>
 
+---
 
-#### 📘 END CHAPTER Y 
+#### 📘 END CHAPTER IV 
 <strong>[⬆️ Back to Top](#top)</strong>
 
 ---
 
 </details>
+
+<details>
+  <summary><strong>CHAPTER V: Design Consistent Hashing</strong></summary>
+
+---
+
+#### 📘 END CHAPTER V 
+<strong>[⬆️ Back to Top](#top)</strong>
+
+---
+
+</details>
+
+<details>
+  <summary><strong>CHAPTER VI:</strong></summary>
+
+---
+
+#### 📘 END CHAPTER VI 
+<strong>[⬆️ Back to Top](#top)</strong>
+
+---
+
+</details>
+
+<details>
+  <summary><strong>CHAPTER VI:</strong></summary>
+
+---
+
+#### 📘 END CHAPTER VII 
+<strong>[⬆️ Back to Top](#top)</strong>
+
+---
+
+</details>
+
