@@ -9,7 +9,7 @@
 - [Tutorial: Containerize a .NET Core API](https://github.com/BaiGanio/BaiGanio/wiki/Tutorial:-Containerize-a-.NET-Core-API)
 ---
 #### `Check Me 4 Workshops!`
-- [Local AI Multimodal Assistant (C# + Ollama)](https://github.com/BaiGanio/BaiGanio/wiki/Tutorial:-Containerize-a-.NET-console-app)
+- [Local AI Multimodal Assistant (C# + Ollama)](https://github.com/BaiGanio/BaiGanio/wiki/CheckMe:-Local-AI-Multimodal-Assistant-(C%23---Ollama))
 ---
 Commands:
 - `ng new my-app --prefix pr`
