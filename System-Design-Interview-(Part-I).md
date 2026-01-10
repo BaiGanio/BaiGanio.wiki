@@ -104,10 +104,6 @@ Back-of-the-envelope estimation is a process which aims problem-solving than res
 
 </details>
 
----
-
-</details>
-
 <details>
   <summary><strong>CHAPTER Y: N/A</strong></summary>
 
