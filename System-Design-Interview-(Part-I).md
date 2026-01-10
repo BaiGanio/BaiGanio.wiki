@@ -1,3 +1,4 @@
+[[Home|Home]]
 # 📘 SYSTEM DESIGN INTERVIEW
 <a id="top"></a>
 <details>
