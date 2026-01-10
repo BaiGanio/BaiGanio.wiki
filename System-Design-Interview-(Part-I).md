@@ -54,7 +54,7 @@ We had to handle this next. We already know that we can use vertical scaling to 
 #### Final notes
 As we saw so far, those simple 11 steps could bring us to the mountain of a million of users and more. But this is not the end of the journey. Those are just the first steps, not the whole journey. For a growing user base, constantly fine-tuning of the system is crucial. It's a repetitive exercise which never ends, and there is no single recipe for success. But knowing how to get there, will help you to stay there for a bit longer. 
 
-#### END OF CHAPTER I
+#### 📘 END OF CHAPTER I
 <strong>[⬆️ Back to Top](#top)</strong>
 
 ---
@@ -65,18 +65,41 @@ As we saw so far, those simple 11 steps could bring us to the mountain of a mill
 <details>
   <summary><strong>CHAPTER II: Back Of The Envelope Estimation</strong></summary>
 
-━━━━━━━━━━━━━━━━━━━  
-### 📖 BEGIN CHAPTER II
+---
 
-## Overview
-Quick estimation techniques for capacity, storage, and throughput.
+Often in system design interviews is required to estimate the capacity or the performance of a system. Back of the envelope stand for a though experiment, where the goal is via calculations to get the common performance numbers. There is no need to be 100% accuracy, but rather to give an overview if a specific design might meet the requirements. But to have good sense of scalability, the following concepts must be well understood:
+* Power of two
 
-## Key Concepts
-- QPS  
-- Latency budgets  
-- Data size estimation  
+Most data units are using a power of two. For example, an ASCII character is a sequence of 8 bits, which is one byte, which is 2^3. Small text files might be of size 1 KB which is 1024 B which is 2^10. High resolution photos is about 1 048 000 B which is 2^20. Massive data centers like Google and Amazon have petabytes, which is 2^50. This might help us to estimate the data volume when dealing with a system design.
+* Latency in computer operations
 
-### 📘 END CHAPTER II  
-━━━━━━━━━━━━━━━━━━━
+This knowledge will help us to build intuition for a system bottlenecks. While choosing for Memory vs. Disk always prefer RAM as it is about 200 000 times faster than the modern SSDs. For example, reading 1Mb from the RAM might take about 250 microseconds, while reading 1MB from disk might take 30 milliseconds. Also, sending a packet from the USA to Europe might take 150 milliseconds, while roundtrip in the same datacenter takes only 50 microseconds.
+* Availability number
+
+This is the ability of the system to stay operational over time. This is measured in percentage and most providers like Google, Amazon provide uptime near 99.9%. This means downtime about 3–4 days for the whole year. Other services provide better availability, like 99.999%, which is equal to 5–6 minutes downtime for the whole year.
+* Twitter QPS and storage
+
+Let's assume that Twitter have 300 million users and half of them are daily active. Each active user posts 2 tweets daily on average, and 10% of those contains media. The data should be stored for 5 years. Basically, the estimation goes like this:
+150 million * 2 tweets / 24 hours / 3600 second = around 3500 tweet queries per second (QPS). The peak usually is estimated by multiplying by 2, so in the peak moments we should have QPS * 2 =  around 7000 tweets per second. On the other side, if we assume that one media file is 1MB large, then media storage =  150 million * 2 tweets * 10% media * 1MB =  around 30 TB per day. For about of 5 years it is like 30 TB * 365 days * 5 years = around 55 PB of storage. 
+* Final notes
+
+Back-of-the-envelope estimation is a process which aims problem-solving than results. It is an experiment which tests which design will meet the requirements.
+
+
+#### 📘 END OF CHAPTER II  
+<strong>[⬆️ Back to Top](#top)</strong>
+
+---
+
+</details>
+
+<details>
+  <summary><strong>CHAPTER XY: Back Of The Envelope Estimation</strong></summary>
+
+
+#### 📘 END CHAPTER XY 
+<strong>[⬆️ Back to Top](#top)</strong>
+
+---
 
 </details>
