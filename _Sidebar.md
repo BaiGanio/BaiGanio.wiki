@@ -11,7 +11,7 @@
   - **Check me!**
     - Chapter II:
       - [YouTube](https://github.com/BaiGanio/BaiGanio/wiki/ChapterII%E2%80%90YouTube) & [WhatsApp](https://github.com/BaiGanio/BaiGanio/wiki/ChapterII%E2%80%90WatsApp)
-      - [Instagram, Netflix, Uber, Dropbox, Reddit]()
+      - [ToDo: Instagram, Netflix, Uber, Dropbox, Reddit]()
     - Chapter III:
       - [Step 1: Clarify](https://github.com/BaiGanio/BaiGanio/wiki/ChapterIII%E2%80%90Step1%E2%80%90Scope)
       - [Step 2: Blueprint](https://github.com/BaiGanio/BaiGanio/wiki/ChapterIII%E2%80%90Step2%E2%80%90Blueprint)
