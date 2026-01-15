@@ -1,7 +1,7 @@
 - [[« Home|Home]] 
 - [[« System-Design-Interview-(Part-I)|System-Design-Interview-(Part-I)]]
 
-## 🔍 More examples of what to clarify in Chapter III → Step 1: Understand the problem and establish a scope
+## Examples of what more to clarify in Chapter III → Step 1: Understand the problem and establish a scope
 
 ### 📦 Data characteristics
 **What data do we store?**
