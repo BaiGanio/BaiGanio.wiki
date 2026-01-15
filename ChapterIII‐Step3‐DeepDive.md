@@ -1,4 +1,5 @@
 🔎 Additional Deep‑Dive Areas
+
 📊 1. Data partitioning & sharding
 How to split data across machines, avoid hotspots, choose shard keys, and rebalance.
 
