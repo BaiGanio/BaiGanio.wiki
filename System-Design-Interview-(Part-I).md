@@ -72,12 +72,13 @@ Back-of-the-envelope often stand for a quick thougth experiment used in system d
 * Power of two
 
 Most data units are using a power of two. For example, an ASCII character is a sequence of 8 bits, which is one byte, which is 2^3. Small text files might be of size 1 KB which is 1024 B which is 2^10.  1MB high resolution photo is about 1 048 000 B which is 2^20. Massive data centers like Google and Amazon have petabytes, which is 2^50. This might help us to estimate the data volume  and the storage more quickly.
+
 * Latency in computer operations
 
-This knowledge will help us to build intuition for a system bottlenecks. While choosing for Memory vs. Disk always prefer RAM as it is about 200 000 times faster than the modern SSDs. For example, reading 1Mb from the RAM might take about 250 microseconds, while reading 1MB from disk might take 30 milliseconds. Also, sending a packet from the USA to Europe might take 150 milliseconds, while roundtrip in the same datacenter takes only 50 microseconds.
+This knowledge will help us to build intuition for a system bottlenecks. While choosing for Memory vs. Disk always prefer RAM as it is about 200 000 times faster than the modern SSDs. For example, reading 1MB from the RAM might take about 250 microseconds, while reading 1MB from disk might take 30 milliseconds. Also, sending a packet from the USA to Europe might take 150 milliseconds, while roundtrip in the same datacenter takes only 50 microseconds.
 * Availability number
 
-This is the ability of the system to stay operational over time. This is measured in percentage and most providers like Google, Amazon provide uptime near 99.9%. This means downtime about 3–4 days for the whole year. Other services provide better availability, like 99.999%, which is equal to 5–6 minutes downtime for the whole year.
+This is the ability of the system to stay operational over time. This is measured in percentage and most providers like Google, Amazon provide uptime near 99.9%. This means downtime about 3–4 days for the whole year. Other of their services provide better availability, like 99.999%, which is equal to 5–6 minutes downtime for the whole year.
 * Twitter QPS and storage
 
 Let's assume that Twitter have 300 million users and half of them are daily active. Each active user posts 2 tweets daily on average, and 10% of those contains media. The data should be stored for 5 years. Basically, the estimation goes like this:
