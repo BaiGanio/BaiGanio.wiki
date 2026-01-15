@@ -9,12 +9,11 @@
   - Chapter II (Estimations):
     - [YouTube](https://github.com/BaiGanio/BaiGanio/wiki/YouTube)
     - [WhatsApp](https://github.com/BaiGanio/BaiGanio/wiki/WhatsApp)
-    - To-Do: 
-      - Instagram
-      - Netflix
-      - Uber
-      - Dropbox
-      - Reddit
+    - Instagram
+    - Netflix
+    - Uber
+    - Dropbox
+    - Reddit
   - Chapter III (Collaboration):
     - [1: Clarify](https://github.com/BaiGanio/BaiGanio/wiki/Clarify)
     - [2: Blueprint](https://github.com/BaiGanio/BaiGanio/wiki/Blueprint)
