@@ -1,5 +1,5 @@
 - [[« Home|Home]] 
-- [[« System-Design-Interview-(Part-I)|System-Design-Interview-(Part-I)]]
+- [« System-Design-Interview-(Part-I)](https://github.com/BaiGanio/BaiGanio/wiki/System-Design-Interview-%28Part-I%29#:~:text=Additional%20elements%20to%20include%20in%20the%20initial%20blueprint)
 
 ## 🔧 Additional elements to include in the initial blueprint
 
