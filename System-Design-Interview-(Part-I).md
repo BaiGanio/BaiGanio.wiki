@@ -54,7 +54,6 @@ We had to handle this next. We already know that we can use vertical scaling to 
 #### Final notes
 As we saw so far, those simple 11 steps could bring us to the mountain of a million of users and more. But this is not the end of the journey. Those are just the first steps, not the whole journey. For a growing user base, constantly fine-tuning of the system is crucial. It's a repetitive exercise which never ends, and there is no single recipe for success. But knowing how to get there, will help you to stay there for a bit longer. 
 
-#### 📘 END OF CHAPTER I
 <strong>[⬆️ Back to Top](#top)</strong>
 
 ---
@@ -93,7 +92,7 @@ Back-of-the-envelope estimation is a process which aims problem-solving than res
 </details>
 
 <details>
-  <summary><strong>(LATEST)📘 CHAPTER III: Framework For System Design Interviews</strong></summary>
+  <summary><strong>📘 CHAPTER III: Framework For System Design Interviews - (LATEST)</strong></summary>
 
 ---
 
