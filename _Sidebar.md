@@ -8,16 +8,15 @@
 - [Tutorial: Containerize a .NET console app](https://github.com/BaiGanio/BaiGanio/wiki/Tutorial:-Containerize-a-.NET-console-app)
 - [Tutorial: Containerize a .NET Core API](https://github.com/BaiGanio/BaiGanio/wiki/Tutorial:-Containerize-a-.NET-Core-API)
 - [System Design Interview (Part I)](https://github.com/BaiGanio/BaiGanio/wiki/System-Design-Interview-(Part-I))
-  - **NOTES**
-    - Chapter II (Estimations):
-      - [YouTube](https://github.com/BaiGanio/BaiGanio/wiki/ChapterII%E2%80%90YouTube)
-      - [WhatsApp](https://github.com/BaiGanio/BaiGanio/wiki/ChapterII%E2%80%90WatsApp)
-      - [To-Do: Instagram, Netflix, Uber, Dropbox, Reddit]()
-    - Chapter III (Collaboration):
-      - [1: Clarify](https://github.com/BaiGanio/BaiGanio/wiki/Clarify)
-      - [2: Blueprint](https://github.com/BaiGanio/BaiGanio/wiki/Blueprint)
-      - [3: Deep Dive](https://github.com/BaiGanio/BaiGanio/wiki/DeepDive)
-      - [4: Wrap-up](https://github.com/BaiGanio/BaiGanio/wiki/WrapUp)
+  - Chapter II (Estimations):
+    - [YouTube](https://github.com/BaiGanio/BaiGanio/wiki/ChapterII%E2%80%90YouTube)
+    - [WhatsApp](https://github.com/BaiGanio/BaiGanio/wiki/ChapterII%E2%80%90WatsApp)
+    - [To-Do: Instagram, Netflix, Uber, Dropbox, Reddit]()
+  - Chapter III (Collaboration):
+    - [1: Clarify](https://github.com/BaiGanio/BaiGanio/wiki/Clarify)
+    - [2: Blueprint](https://github.com/BaiGanio/BaiGanio/wiki/Blueprint)
+    - [3: Deep Dive](https://github.com/BaiGanio/BaiGanio/wiki/DeepDive)
+    - [4: Wrap-up](https://github.com/BaiGanio/BaiGanio/wiki/WrapUp)
 ---
 #### `Check Me 4 Workshops!`
 - [Local AI Multimodal Assistant (C# + Ollama)](https://github.com/BaiGanio/BaiGanio/wiki/CheckMe:-Local-AI-Multimodal-Assistant-(C%23---Ollama))
