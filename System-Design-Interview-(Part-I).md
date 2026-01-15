@@ -103,6 +103,8 @@ However, there is a common steps to follow, to be able to find the best possible
 
 Here the main goal is to start asking questions and gather information. Each assumption should be written down. Here is the point that everything that shapes the system should be clarified - features, user scale (0-1Million), traffic etc.
 
+> - [More examples of what to clarify](https://github.com/BaiGanio/BaiGanio/wiki/ChapterIII%E2%80%90Step1%E2%80%90Scope)
+
 * #### Step 2 : Propose high level design
 
 Initial blueprint should be shared where key components should be sketched and some of the most common use cases should be discussed. Also, back-of-the-envelope estimation should be included, which will proof that the design will met the requirements.
@@ -110,6 +112,8 @@ Initial blueprint should be shared where key components should be sketched and s
 * #### Step 3: Design deep dive
 
 Once the scope and the design are aligned, it's time to explore some components in details. There is no single focus component. It depends on the seniority. Like for URL shortener a hash strategy might be a key topic, but like for chat - latency and presence might matter more.
+
+> - [More Deep‑Dive Areas](https://github.com/BaiGanio/BaiGanio/wiki/ChapterIII%E2%80%90Step3%E2%80%90DeepDive) 
 
 * #### Step 4: Wrap up
 
