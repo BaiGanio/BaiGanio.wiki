@@ -1,3 +1,5 @@
+[[Home|Home]]
+
 🔎 Additional Deep‑Dive Areas
 
 📊 1. Data partitioning & sharding
