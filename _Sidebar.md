@@ -5,8 +5,6 @@
   - _[[Git|https://git-scm.com/downloads]]_ `(required)`
 ***
 #### `Articles`
-- [Tutorial: Containerize a .NET console app](https://github.com/BaiGanio/BaiGanio/wiki/Tutorial:-Containerize-a-.NET-console-app)
-- [Tutorial: Containerize a .NET Core API](https://github.com/BaiGanio/BaiGanio/wiki/Tutorial:-Containerize-a-.NET-Core-API)
 - [System Design Interview (Part I)](https://github.com/BaiGanio/BaiGanio/wiki/System-Design-Interview-(Part-I))
   - Chapter II (Estimations):
     - [YouTube](https://github.com/BaiGanio/BaiGanio/wiki/ChapterII%E2%80%90YouTube)
