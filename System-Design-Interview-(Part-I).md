@@ -109,6 +109,8 @@ Here the main goal is to start asking questions and gather information. Each ass
 
 Initial blueprint should be shared where key components should be sketched and some of the most common use cases should be discussed. Also, back-of-the-envelope estimation should be included, which will proof that the design will met the requirements.
 
+> - [Additional elements to include in the initial blueprint](https://github.com/BaiGanio/BaiGanio/wiki/ChapterIII%E2%80%90Step2%E2%80%90Blueprint)
+
 * #### Step 3: Design deep dive
 
 Once the scope and the design are aligned, it's time to explore some components in details. There is no single focus component. It depends on the seniority. Like for URL shortener a hash strategy might be a key topic, but like for chat - latency and presence might matter more.
@@ -118,6 +120,8 @@ Once the scope and the design are aligned, it's time to explore some components 
 * #### Step 4: Wrap up
 
 Closing with concise recap and addressing potential future bottlenecks, failure scenarios, how the system evolves from zero to million.
+
+> - [Ideas for wrap‑up](https://github.com/BaiGanio/BaiGanio/wiki/ChapterIII%E2%80%90Step4%E2%80%90WrapUp)
 
 * #### Final notes
 
