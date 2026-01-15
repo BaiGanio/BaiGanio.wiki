@@ -1,6 +1,9 @@
+[[Home|Home]]
+
 These are the kinds of questions strong candidates ask to shape the system before designing anything.
 
-🔍 More examples of what to clarify in Step 1
+## 🔍 More examples of what to clarify in Step 1
+
 📦 Data characteristics
 What data do we store
 
