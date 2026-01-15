@@ -7,7 +7,11 @@ Some ideas for strong **wrap-up** based on Chapter III → Step 4: Wrap up
 
 ### 📏 1. Revisit key trade‑offs
 
-**Briefly restate the major decisions and why you chose them (consistency vs availability, SQL vs NoSQL, push vs pull, etc.).**
+**Briefly restate the major decisions and why you chose them**
+- consistency vs availability
+- SQL vs NoSQL
+- push vs pull
+- etc.
 
 This shows intentional design, not guesswork.
 
