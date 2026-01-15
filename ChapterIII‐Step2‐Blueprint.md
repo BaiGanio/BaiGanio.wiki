@@ -1,4 +1,6 @@
-🔧 Additional elements to include in the initial blueprint
+[[Home|Home]]
+
+## 🔧 Additional elements to include in the initial blueprint
 
 📐 1. Define system boundaries
 Clarify what the system does and does not do. This prevents over‑engineering and shows you can scope realistically.
