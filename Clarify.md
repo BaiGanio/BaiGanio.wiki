@@ -3,6 +3,10 @@
 
 Examples of what more to clarify in Chapter III → Step 1: Understand the problem and establish a scope
 
+- The main goal is to start asking questions and gather information. 
+- Each assumption should be written down. 
+- Everything that shapes the system should be clarified - features, user scale (0-1Million), traffic etc.
+
 ### 📦 Data characteristics
 **What data do we store?**
 - Average object size (tweet size, image size, message size)
