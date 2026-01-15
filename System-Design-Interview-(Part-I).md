@@ -100,6 +100,7 @@ Back-of-the-envelope estimation is a process which aims problem-solving than res
 ---
 
 System design interviews have the purpose to simulate real-case collaboration. The goal is to be shown the way of thinking on the problem, clarifying some of the requirements, defending decisions responding on feedback and asking questions all the time.
+
 However, there is a common steps to follow, to be able to find the best possible solution for the timeframe.
 * #### Step 1: Understand the problem and establish a scope
 
