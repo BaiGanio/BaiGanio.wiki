@@ -1,3 +1,5 @@
+[[Home|Home]]
+
 ## 🔚 Additional ideas for a strong wrap‑up
 
 📏 1. Revisit key trade‑offs
