@@ -1,5 +1,5 @@
-- [[Home|Home]] 
-- [[System-Design-Interview-(Part-I)|System-Design-Interview-(Part-I)]]
+- [[« Home|Home]] 
+- [[« System-Design-Interview-(Part-I)|System-Design-Interview-(Part-I)]]
 
 ## These are the kinds of questions strong candidates ask to shape the system before designing anything.
 
