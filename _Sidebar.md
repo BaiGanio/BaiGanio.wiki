@@ -10,8 +10,7 @@
 - [System Design Interview (Part I)](https://github.com/BaiGanio/BaiGanio/wiki/System-Design-Interview-(Part-I))
   - **Check me!**
     - Chapter II:
-      - [YouTube‑like Video Platform](https://github.com/BaiGanio/BaiGanio/wiki/ChapterII%E2%80%90YouTube)
-      - [WhatsApp‑like Messaging System](https://github.com/BaiGanio/BaiGanio/wiki/ChapterII%E2%80%90WatsApp)
+      - [YouTube](https://github.com/BaiGanio/BaiGanio/wiki/ChapterII%E2%80%90YouTube) & [WhatsApp](https://github.com/BaiGanio/BaiGanio/wiki/ChapterII%E2%80%90WatsApp)
       - [Instagram, Netflix, Uber, Dropbox, Reddit]()
     - Chapter III:
       - [Step 1: Clarify](https://github.com/BaiGanio/BaiGanio/wiki/ChapterIII%E2%80%90Step1%E2%80%90Scope)
