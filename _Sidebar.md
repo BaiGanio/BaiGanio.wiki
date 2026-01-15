@@ -10,8 +10,8 @@
 - [System Design Interview (Part I)](https://github.com/BaiGanio/BaiGanio/wiki/System-Design-Interview-(Part-I))
   - **Check me!**
     - Chapter II:
-      - Example 1
-      - Example 2
+      - [YouTube‑like Video Platform]()
+      - [WhatsApp‑like Messaging System]
     - Chapter III:
       - [Step 1: Clarify](https://github.com/BaiGanio/BaiGanio/wiki/ChapterIII%E2%80%90Step1%E2%80%90Scope)
       - [Step 2: Blueprint](https://github.com/BaiGanio/BaiGanio/wiki/ChapterIII%E2%80%90Step2%E2%80%90Blueprint)
