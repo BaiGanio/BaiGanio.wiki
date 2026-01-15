@@ -14,7 +14,7 @@
       - Netflix
       - Uber
       - Dropbox
-      - Reddit]
+      - Reddit
   - Chapter III (Collaboration):
     - [1: Clarify](https://github.com/BaiGanio/BaiGanio/wiki/Clarify)
     - [2: Blueprint](https://github.com/BaiGanio/BaiGanio/wiki/Blueprint)
