@@ -1,5 +1,7 @@
-🔚 Additional ideas for a strong wrap‑up
+## 🔚 Additional ideas for a strong wrap‑up
+
 📏 1. Revisit key trade‑offs
+
 Briefly restate the major decisions and why you chose them (consistency vs availability, SQL vs NoSQL, push vs pull, etc.). This shows intentional design, not guesswork.
 
 🧪 2. Mention testing & validation
