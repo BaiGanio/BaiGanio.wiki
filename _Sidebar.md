@@ -14,7 +14,7 @@
       - [WhatsApp](https://github.com/BaiGanio/BaiGanio/wiki/ChapterII%E2%80%90WatsApp)
       - [To-Do: Instagram, Netflix, Uber, Dropbox, Reddit]()
     - Chapter III (Collaboration):
-      - [1: Clarify](https://github.com/BaiGanio/BaiGanio/wiki/ChapterIII%E2%80%90Step1%E2%80%90Scope)
+      - [1: Clarify](https://github.com/BaiGanio/BaiGanio/wiki/Clarify)
       - [2: Blueprint](https://github.com/BaiGanio/BaiGanio/wiki/ChapterIII%E2%80%90Step2%E2%80%90Blueprint)
       - [3: Deep Dive](https://github.com/BaiGanio/BaiGanio/wiki/ChapterIII%E2%80%90Step3%E2%80%90DeepDive)
       - [4: Wrap-up](https://github.com/BaiGanio/BaiGanio/wiki/ChapterIII%E2%80%90Step4%E2%80%90WrapUp)
