@@ -1,6 +1,7 @@
-[[Home|Home]]
+- [[Home|Home]]
+- [[« System-Design-Interview-(Part-I)|System-Design-Interview-(Part-I)]]
 
-## 🔎 Additional Deep‑Dive Areas
+Additional **deep-dive** areas from Chapter III → Step 3: Design deep dive
 
 ### 📊 1. Data partitioning & sharding
 **How to split data across machines, avoid hotspots, choose shard keys, and rebalance.**
