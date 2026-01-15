@@ -9,7 +9,7 @@
 - [Tutorial: Containerize a .NET Core API](https://github.com/BaiGanio/BaiGanio/wiki/Tutorial:-Containerize-a-.NET-Core-API)
 - [System Design Interview (Part I)](https://github.com/BaiGanio/BaiGanio/wiki/System-Design-Interview-(Part-I))
   - **Check me!**
-    - Chapter II:
+    - Chapter II (Estimations):
       - [YouTube](https://github.com/BaiGanio/BaiGanio/wiki/ChapterII%E2%80%90YouTube) & [WhatsApp](https://github.com/BaiGanio/BaiGanio/wiki/ChapterII%E2%80%90WatsApp)
       - [To-Do: Instagram, Netflix, Uber, Dropbox, Reddit]()
     - Chapter III:
