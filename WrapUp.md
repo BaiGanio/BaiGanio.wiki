@@ -1,4 +1,7 @@
-[[Home|Home]]
+- [[Home|Home]]
+- [[« System-Design-Interview-(Part-I)|System-Design-Interview-(Part-I)]]
+
+Some ideas for strong **wrap-up** based on Chapter III → Step 4: Wrap up
 
 ## 🔚 Additional ideas for a strong wrap‑up
 
