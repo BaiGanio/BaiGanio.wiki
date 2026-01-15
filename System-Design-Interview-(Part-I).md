@@ -109,7 +109,7 @@ Here the main goal is to start asking questions and gather information. Each ass
 
 * #### Step 2 : Propose high level design
 
-The main goal is to start asking questions and gather information. Each assumption should be written down. Here is the point that everything that shapes the system should be clarified - features, user scale (0-1Million), traffic etc.
+Initial blueprint should be shared where key components should be sketched and some of the most common use cases should be discussed. Also, back-of-the-envelope estimation should be included, which will proof that the design will met the requirements.
 
 * #### Step 3: Design deep dive
 
