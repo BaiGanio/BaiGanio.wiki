@@ -1,7 +1,7 @@
 - [[« Home|Home]] 
 - [[« System-Design-Interview-(Part-I)|System-Design-Interview-(Part-I)]]
 
-Examples of what more to clarify in Chapter III → Step 1: Understand the problem and establish a scope
+Examples of what more to **clarify** based on Chapter III → Step 1: Understand the problem and establish a scope
 
 - The main goal is to start asking questions and gather information. 
 - Each assumption should be written down. 
