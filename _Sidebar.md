@@ -8,8 +8,13 @@
 - [System Design Interview (Part I)](https://github.com/BaiGanio/BaiGanio/wiki/System-Design-Interview-(Part-I))
   - Chapter II (Estimations):
     - [YouTube](https://github.com/BaiGanio/BaiGanio/wiki/YouTube)
-    - [WhatsApp](https://github.com/BaiGanio/BaiGanio/wiki/WatsApp)
-    - [To-Do: Instagram, Netflix, Uber, Dropbox, Reddit]()
+    - [WhatsApp](https://github.com/BaiGanio/BaiGanio/wiki/WhatsApp)
+    - To-Do: 
+      - Instagram
+      - Netflix
+      - Uber
+      - Dropbox
+      - Reddit]
   - Chapter III (Collaboration):
     - [1: Clarify](https://github.com/BaiGanio/BaiGanio/wiki/Clarify)
     - [2: Blueprint](https://github.com/BaiGanio/BaiGanio/wiki/Blueprint)
