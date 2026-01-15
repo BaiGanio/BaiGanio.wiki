@@ -25,7 +25,7 @@ This helps the interviewer see your mental model of the system.
 This shows intentionality, not guesswork.
 
 ### 🗂️ 4. Early data‑model sketch
-**A lightweight outline of key entities (User, Tweet, Message, URLMapping, etc.) and their relationships. **
+**A lightweight outline of key entities (User, Tweet, Message, URLMapping, etc.) and their relationships.**
 - Not a full schema — just enough to anchor the design.
 
 ### 🧭 5. Identify critical constraints
