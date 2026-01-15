@@ -67,11 +67,11 @@ As we saw so far, those simple 11 steps could bring us to the mountain of a mill
   <summary><strong>CHAPTER II: Back Of The Envelope Estimation</strong></summary>
 
 ---
+Back-of-the-envelope often stand for a quick thougth experiment used in system design interviews to check if given design can met the requirements. It's main goal it's not to be 100% accurate estimation, but rather to give a performance overview of the specified design.
 
-Often in system design interviews is required to estimate the capacity or the performance of a system. Back of the envelope stand for a though experiment, where the goal is via calculations to get the common performance numbers. There is no need to be 100% accuracy, but rather to give an overview if a specific design might meet the requirements. But to have good sense of scalability, the following concepts must be well understood:
 * Power of two
 
-Most data units are using a power of two. For example, an ASCII character is a sequence of 8 bits, which is one byte, which is 2^3. Small text files might be of size 1 KB which is 1024 B which is 2^10. High resolution photos is about 1 048 000 B which is 2^20. Massive data centers like Google and Amazon have petabytes, which is 2^50. This might help us to estimate the data volume when dealing with a system design.
+Most data units are using a power of two. For example, an ASCII character is a sequence of 8 bits, which is one byte, which is 2^3. Small text files might be of size 1 KB which is 1024 B which is 2^10.  1MB high resolution photo is about 1 048 000 B which is 2^20. Massive data centers like Google and Amazon have petabytes, which is 2^50. This might help us to estimate the data volume  and the storage more quickly.
 * Latency in computer operations
 
 This knowledge will help us to build intuition for a system bottlenecks. While choosing for Memory vs. Disk always prefer RAM as it is about 200 000 times faster than the modern SSDs. For example, reading 1Mb from the RAM might take about 250 microseconds, while reading 1MB from disk might take 30 milliseconds. Also, sending a packet from the USA to Europe might take 150 milliseconds, while roundtrip in the same datacenter takes only 50 microseconds.
