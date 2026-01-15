@@ -1,8 +1,7 @@
 [[Home|Home]]
-# 📘 SYSTEM DESIGN INTERVIEW
 <a id="top"></a>
 <details>
-  <summary><strong>CHAPTER I: From Zero To Millions Of Users</strong></summary>
+  <summary><strong>📘 CHAPTER I: From Zero To Millions Of Users</strong></summary>
 
 ---
 
@@ -64,7 +63,7 @@ As we saw so far, those simple 11 steps could bring us to the mountain of a mill
 
 
 <details>
-  <summary><strong>CHAPTER II: Back Of The Envelope Estimation</strong></summary>
+  <summary><strong>📘 CHAPTER II: Back Of The Envelope Estimation</strong></summary>
 
 ---
 Back-of-the-envelope often stand for a quick thougth experiment used in system design interviews to check if given design can met the requirements. It's main goal it's not to be 100% accurate estimation, but rather to give a performance overview of the specified design.
@@ -87,8 +86,6 @@ Let's assume that Twitter have 300 million users and half of them are daily acti
 
 Back-of-the-envelope estimation is a process which aims problem-solving than results. It is an experiment which tests which design will meet the requirements.
 
-
-#### 📘 END OF CHAPTER II  
 <strong>[⬆️ Back to Top](#top)</strong>
 
 ---
@@ -96,7 +93,7 @@ Back-of-the-envelope estimation is a process which aims problem-solving than res
 </details>
 
 <details>
-  <summary><strong>(LATEST) CHAPTER III: Framework For System Design Interviews</strong></summary>
+  <summary><strong>(LATEST)📘 CHAPTER III: Framework For System Design Interviews</strong></summary>
 
 ---
 
@@ -123,7 +120,6 @@ Closing with concise recap and addressing potential future bottlenecks, failure 
 
 Key for the hole is to ask questions, collaborate actively with the interviewer like teammate and avoid rushing into solutions. Stay calm, curious and keep pushing forward.
 
-#### 📘 END CHAPTER III 
 <strong>[⬆️ Back to Top](#top)</strong>
 
 ---
