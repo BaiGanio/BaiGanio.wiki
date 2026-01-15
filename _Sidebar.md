@@ -15,9 +15,9 @@
       - [To-Do: Instagram, Netflix, Uber, Dropbox, Reddit]()
     - Chapter III (Collaboration):
       - [1: Clarify](https://github.com/BaiGanio/BaiGanio/wiki/Clarify)
-      - [2: Blueprint](https://github.com/BaiGanio/BaiGanio/wiki/ChapterIII%E2%80%90Step2%E2%80%90Blueprint)
-      - [3: Deep Dive](https://github.com/BaiGanio/BaiGanio/wiki/ChapterIII%E2%80%90Step3%E2%80%90DeepDive)
-      - [4: Wrap-up](https://github.com/BaiGanio/BaiGanio/wiki/ChapterIII%E2%80%90Step4%E2%80%90WrapUp)
+      - [2: Blueprint](https://github.com/BaiGanio/BaiGanio/wiki/Blueprint)
+      - [3: Deep Dive](https://github.com/BaiGanio/BaiGanio/wiki/DeepDive)
+      - [4: Wrap-up](https://github.com/BaiGanio/BaiGanio/wiki/WrapUp)
 ---
 #### `Check Me 4 Workshops!`
 - [Local AI Multimodal Assistant (C# + Ollama)](https://github.com/BaiGanio/BaiGanio/wiki/CheckMe:-Local-AI-Multimodal-Assistant-(C%23---Ollama))
