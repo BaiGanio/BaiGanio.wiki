@@ -125,11 +125,28 @@ Key for the hole is to ask questions, collaborate actively with the interviewer 
 </details>
 
 <details>
-  <summary><strong>CHAPTER IV: Design A Rate Limiter</strong></summary>
+  <summary><strong>📘 CHAPTER IV: Design A Rate Limiter</strong></summary>
 
 ---
 
-#### 📘 END CHAPTER IV 
+Often in a system with a lot of users, the volume of request sent back to that system is increasing also. So, here we face a small issue. How to limit the user requests over specific time period, so the overall load to be decreased. For example, we can restrict the user to create no more than 2 posts per second or only 10 accounts to be created from the same IP per day. There is a lot of benefits designing a rate limiter besides offloading the server. Also, it helps to reduce cost if third party APIs are used. And the most beneficial is that it prevents Denial of Service (DoS) attacks, by simply blocking the excess calls. 
+
+* ### Step 1 – Understand the problem and establish design scope
+
+On this step is quite right to ask questions like what kind of limiter will be build – client-side or server-side. Should it limit on user Id, IP or other data. Should it be a separate service or should be implemented in existing application code. Should the system inform back the blocked user. 
+
+NOTE: Additional requirements could be pointed by the person leading the interview. Take them in consideration.
+
+* ### Step 2. Propose high-level design
+
+But here comes the catch. This choice is suitable and even better if there is used microservice architecture and this API gateway is already included. But in most cases other properties matter as well. Like what is the technology stack used, the programming language. Will be implemented ourselves or be used as third party. And the most important is to be defined the algorithm which suits the requirements.
+Algorithms:
+- Token Bucket – we start with full bucket of pre-defined size of tokens(requests), let’s say 4. Also, we put/refill on preset time rate 2 tokens per second. If the bucket is full - we add nothing. Each request consumes 1 token. If the bucket is empty – the request is dropped. Note: if we limit on IP – we should have bucket for each IP. If we limit on API endpoints – we should have bucket for each endpoint.
+- Leaking Bucket – this algorithm is implemented as (FIFO) first-in-first-out queue. When request is sent – the queue is checked. If is full – the request is dropped, else it’s added to the queue. On regular intervals the requests are taken from the queue.
+- Fixed Window Counter Algorithm – this algorithm work with pre-defined time windows, let’s say 1 second and fixed-size of allowed requests, let’s say 5. There is a counter for each window which increments by each request. If the counter gets equal to the allowed threshold – the following requests are dropped. One problem here is that with this approach, at the edges of each window there could be valuated more request than the allowed quota.
+
+
+
 <strong>[⬆️ Back to Top](#top)</strong>
 
 ---
