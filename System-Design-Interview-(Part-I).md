@@ -5,54 +5,51 @@
 
 ---
 
-As the journey of a thousand miles starts with a single step, our journey to millions of users begins with a few core steps. Each step introduces a new challenge, and scaling systems follows the same pattern.
-#### Step 1: Each first step is always the same  
+The chapter outlines the architectural steps required to scale an application from a simple single‑server setup to a globally distributed system, which at the end will be capable of serving millions of users.
 
- Pack all of your stuffs in one bag and you are ready to go. For our journey, this means that we can start with all in one approach like       Single Server Setup, where we can handle in one place our web app, database, cache, etc. 
+**1. Single Server:** 
 
-#### Step 2:  Layers 
+Everything starts with all-in-one server, where the application, the database, the cache etc. are kept in one place. While this works for a small amount of users and low traffic, it became an issue very quickly.
 
-For targeting millions of users, Single Server Setup is not enough. Often the journey requires each resource used to be in its own tier/layer, thus why it can scale independently. For us, this mean to separate the web server from the database, which will allow both to be maintained by their own demands. For simplicity, we’ll call them Web Tier and Database Tier. 
+**2. Layers:**
 
-#### Step 3:  Vertical scaling 
+To be able to scale independently, the system should be split into tiers. Basically, they are called Web Tier and Database Tier. Each one of them have own needs for growth and this way it can be maintained more easily.
 
-With the growth of our users, from time to time we’ve seen increased traffic to our website and our web server is reaching its load limit. Here we should face a new approach called Vertical Scaling, which means to scale-up, which in simple terms means just adding more RAM and CPU to the server, so it can handle this increased demand. But we are targeting to millions of users, so when the user base continuous to grow, adding more RAM and CPU to a server have its own physical limitations. Besides, we’ve seen that when the server is down, none of our users can reach the website. 
+**3. Vertical Scaling:** 
 
-#### Step 4: Horizontal scaling  
+When the user base grows and the web server is reaching its limits (downtime, latency), one way to react on the system is so-called "scale up". This is simply adding more CPU and RAM, but it has its own physical limitations as well. Hence, single server still means single point of failure.
 
-This failover issue can be addressed with the horizontal scaling approach. In this case, it means to scale-out - add one or more servers to our pool of resources if needed. As guest, we can remove one/many once don’t needed. 
+**4. Horizontal scaling:** 
 
-#### Step 5: Wrap up of the previous steps 
+To avoid downtime and increase the capacity of the system, we can use the "scale-out" approach. Simply, adding more servers. But this adds a small tier of complexity, as routing mechanism should be implemented.
 
-It’s time to address what we’ve learned so far and put to action the knowledge gathered. Let’s tackle our Web Tier and resolve the failover issue we are facing. The easiest way is to add one more server and a load balancer. The idea here is that the Load Balancer could collect all incoming request from the internet and then, via private IPs, to route the request to a specific server. This way, if one server is down, the other can handle the demand until a new server is configured. But, while resolving this issue, a new one occurs on the Database tier. Database starts to face increasing load of read/write operations. It’s a single database, so we can tackle this issue as well. The one of the common approaches is so called DB replication. In simple terms, this means that we should have one master database, which will take all write (insert/update/delete) operations, and a slave database, which will handle only read operations. This model allows more queries to be processed in parallel. The failover of the master database is resolved by promoting the slave database to master and it will handle all read/write operations until the new slave database is available. 
+**5. Load Balancing & DB Replication:** 
 
-#### Step 6: Polish the load/response time with Cache tier and CDN 
+The load balancer fits perfectly in the horizontal scaling scenario. It can be used to distribute traffic among many servers. To offload the database we can use database replication. Simply, we have one "master" database which takes all write operations, and a replica database which is called "slave". It takes all read operations. This gives significant performance and resolves the fail-over issue when a single database in use. Now, if master database is down - one of the "slave" databases is promoted to "master".
 
-Often, to be able to offload a database, we can use cache to store frequently requested data, which later will be served more quickly. The cache is a temporary data store layer which boost the application performance by reducing the calls to the database. While it’s quite useful, several pitfalls must be taken in consideration: expiration of the cache – if it expires too soon, frequent calls to the database will be made. If expiration is too long, then data will be outdated. The cache and the data store are not in sync as the data modifying operations are not in a single transaction. Besides, a single cache server is guaranteed to be the single point of failure, so several might be required to be able to ensure that the system will work if one cache server is down. Other commonly used approach to increase response time is the use of CDN (content delivery network), which is geographically dispersed servers used to serve static content like videos, images, CSS and other. The common pitfalls are that they are run by 3rd party companies, where it’s paid for data transfer in and out of the CDN. Also, expiration of the cached item in the CDN is important, plus the availability when this 3rd party service goes down. 
+**6. Caching & CDN:** 
 
-#### Step 7: The State  
+To reduce database load even more, caching is used as mechanism to store frequently accessed data. To increase response time - CDNs could be used. They serve static content over geographically distributed nodes. Both are adding another small complexity layer as each should take care of expiration, consistency and third-party libraries
 
-While we were polishing performance and resolving failovers, a new issue occurs, and it’s related to the horizontal scaling of the Web tier. While we were in the Single Server Setup scenario, we weren’t forced to think about the state of the user data, as we were keeping /remembering it from one request to another. This client data could be a choosy of preferred language or favorite color theme. Without knowing, we were using a stateful architecture for our Web tier. But now. With demand for more servers, this state couldn’t be persisted from server to server, so the requests of the same user should be routed to the one and the same server. While this is kind of convenient approach, a more robust solution can come in handy. We can use stateless architecture, where we have a separated data store (relational or NoSQL database) for the state and all servers can connect to it. This will allow the load balancer to route to any server now. Plus, we can add and remove as many servers as we need, which means we can autoscale our Web tier easily. 
+**7. Stateless Architecture**:
 
-#### Step 8: Data center 
+In a system, where adding and removing servers is a daily routine, storing user session data like preferred language or theme is a bit tricky. One solution is to route the same user to the same server. But when the server is gone, then the issue arise. One better solution is to move the user state to a shared data store. Thus, way each server can handle any user request.
 
-We are quite there to millions of users, but now quite... yet. We can imagine, that in our setup, instead of scaling servers, we are scaling the data center.  As near a million users across Europe, the demand for better service is growing. Traffic needs to be routed to a region where demand is higher. Thus, why we can have one data center (DC) in East Europe and one in West Europe. This will guarantee better load/response time based on the closest location of the user to a DC. The last one requires the use of GeoDNS, which will allow the Load Balancer to route to the nearest DC. One of the common pitfalls might be the data synchronizations between the centers. Often, as the use of local/regional cache and shared data, when one DC is down, the data from it doesn’t persist in the one DC which is available. This is resolved by data replication across the DCs. 
+**8. Multi-Data-Center:** 
 
-#### Step 9: The messaging 
+To be able to serve users across different regions of the world, multiple datacenters should be introduced. We can use a service called GeoDNS. This will allow the load balancer to route to the nearest DC. The other thing to consider is what happens when one DC is down? All local/regional cache and shared data is gone also. Hence, data replication between DCs becomes essential to avoid data loss or divergence.
 
-While trying to leverage on the scale of large application, one preferred method to support asynchronous request between the servers is the Message queue. It's a component which can be stored in memory and can be used to distribute this request. So, in case one server produces a message (thus why called producer\publisher), the last one is stored in the queue. In this scenario, we don't need to worry if the other server or services are available. In the other case, when the consumer service reads the message from the queue, it won't need to worry if the publisher is available or not. Like this we can scale both sides, the publisher and the consumer, independently.
+**9. Messaging Queues:** 
 
-#### Step 10: Logging, metrics and automation
+One way to decouple services and allow asynchronous communications is the use of message queues. This way, we don't need to worry if the consumer service is available when the publisher service produces the message. And vice versa, the consumer doesn't care if the producer of the message is available or not. With this decoupling - each service (publisher/consumer) can scale independently.
 
-Big applications require investment in such tools, as it is essential for the whole health of the system. Logging errors, for example, might require other tools to aggregate them and to provide a centralized view. Collecting metric data about CPU, memory, disk I/O, cache, daily active users are also one of the most essential. For automation, we can point to continuous integration (CI), where we can verify that each code check in is verified via build, test, deploy processes, which will increase the developer productivity.
+**10. Logging, Metric & Automation:** 
 
-#### Step 11: Database scaling
+Large systems required centralized logging, metrics for CPU, memory, I/O, user activity. Also, CI pipelines for automated build/test/deploy. Investing in such tools is crucial for the overall health of a system.
 
-Now, when we serve millions of users daily, we are about to face another problem - millions of users means a tons of data produced.
-We had to handle this next. We already know that we can use vertical scaling to fulfill the demand. More RAM, more CPU, more disk. One of the modern top tier servers provides 24 TB of RAM and can hadle and store a bunch of data. But the drawback here are the physical limitations, the high cost and that only one server means absolutely single point of failure for the whole system. The more convenient approach is the horizontal scaling, where we can add more database servers. This will force us to shard our database. Each shard then will use the same schema, but the data will be strictly unique to the shard itself. To find the correct shard to access data is by using a hash function, the result of which will point to the appropriate shard. And again, the main component of this function will be the sharding key. Choosing the correct key will allow to route database queries to the correct database. For example, we need to sharding our users database. We can use the user_id as sharding key, and our has function would look like this: result = user_id % 4, where result for user with id = 4 is 0, then goes to shard 0 and for user with id = 5, the result will be 1, which will route to shard 1. Common issues here came when a single shard can no longer hold the data and the last one needs to be re-sharded and the sharding key to be updated. Also, the celebrity problem should be taken in consideration - it means that if you store data for Justin Bieber and Katy Perry in one shard. This will guarantee a lot of read operations. So, either each celebrity should have each own shard or further partitioning might be required. There is a problem when the data is shared across the servers. We cannot perform join operations, so we need to denormalize the data onto a single server, where we can query all our read requests and use caching as well to offload the database.
+**11. Database Sharding:** 
 
-#### Final notes
-As we saw so far, those simple 11 steps could bring us to the mountain of a million of users and more. But this is not the end of the journey. Those are just the first steps, not the whole journey. For a growing user base, constantly fine-tuning of the system is crucial. It's a repetitive exercise which never ends, and there is no single recipe for success. But knowing how to get there, will help you to stay there for a bit longer. 
+When the data volume is increased to a point where even replicated databases aren't enough, sharding is one way to tackle the issue. We use horizontal scaling to "scale-out" by adding more database servers. Then we shard our database by a determined hash key, which will allows us to retrieve data from the correct shard when requested. Few challenges are re-sharding when shard grows too large, celebrity problem - so-called hot shards, no join operations could be performed (this requires denormalization into another server and heavy caching)
 
 <strong>[⬆️ Back to Top](#top)</strong>
 
