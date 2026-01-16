@@ -64,19 +64,22 @@ When the data volume is increased to a point where even replicated databases are
 ---
 Back-of-the-envelope often stand for a quick thougth experiment used in system design interviews to check if given design can met the requirements. It's main goal it's not to be 100% accurate estimation, but rather to give a performance overview of the specified design.
 
-* Power of two
+#### Power of two - This helps to quickly estimate the data volume and the storage needs.
 
-Most data units are using a power of two. For example, an ASCII character is a sequence of 8 bits, which is one byte, which is 2^3. Small text files might be of size 1 KB which is 1024 B which is 2^10.  1MB high resolution photo is about 1 048 000 B which is 2^20. Massive data centers like Google and Amazon have petabytes, which is 2^50. This might help us to estimate the data volume  and the storage more quickly.
+Most data units are using a power of two. For example, an ASCII character is a sequence of 8 bits, which is one byte (1 Byte), which is 2^3. Small text files might be of size 1 KB which is 2^10 bytes. 1MB photo is 2^20. Massive data centers like Google and Amazon have petabytes, which is 1 PB = 2^50 bytes.
 
-* Latency in computer operations
+#### Latency in computer operations - these numbers help to identify system bottlenecks.
 
-This knowledge will help us to build intuition for a system bottlenecks. While choosing for Memory vs. Disk always prefer RAM as it is about 200 000 times faster than the modern SSDs. For example, reading 1MB from the RAM might take about 250 microseconds, while reading 1MB from disk might take 30 milliseconds. Also, sending a packet from the USA to Europe might take 150 milliseconds, while roundtrip in the same datacenter takes only 50 microseconds.
-* Availability number
+RAM as it is about 200 000 times faster than the modern SSDs. For example, reading 1MB from the RAM might take about 250 microseconds, while reading 1MB from disk might take 30 milliseconds. Also, sending a packet from the USA to Europe might take 150 milliseconds, while roundtrip in the same datacenter takes only 50 microseconds.
+
+#### Availability number
 
 This is the ability of the system to stay operational over time. This is measured in percentage and most providers like Google, Amazon provide uptime near 99.9%. This means downtime about 3–4 days for the whole year. Other of their services provide better availability, like 99.999%, which is equal to 5–6 minutes downtime for the whole year.
-* Twitter QPS and storage
 
-Let's assume that Twitter have 300 million users and half of them are daily active. Each active user posts 2 tweets daily on average, and 10% of those contains media. The data should be stored for 5 years. Basically, the estimation goes like this:
+#### Twitter QPS and storage - demonstrates how to estimate load and storage needs.
+
+  - Let's assume that Twitter have 300 million users and half of them are daily active. Each active user posts 2 tweets daily on average, and 10% of those contains media. The data should be stored for 5 years. 
+  - Basically, the estimation goes like this:
 150 million * 2 tweets / 24 hours / 3600 second = around 3500 tweet queries per second (QPS). The peak usually is estimated by multiplying by 2, so in the peak moments we should have QPS * 2 =  around 7000 tweets per second. On the other side, if we assume that one media file is 1MB large, then media storage =  150 million * 2 tweets * 10% media * 1MB =  around 30 TB per day. For about of 5 years it is like 30 TB * 365 days * 5 years = around 55 PB of storage. 
 * Final notes
 
