@@ -92,7 +92,7 @@ Back-of-the-envelope estimation is a process which aims problem-solving than res
 </details>
 
 <details>
-  <summary><strong>📘 CHAPTER III: Framework For System Design Interviews - (LATEST)</strong></summary>
+  <summary><strong>📘 CHAPTER III: Framework For System Design Interviews</strong></summary>
 
 ---
 
@@ -125,7 +125,7 @@ Key for the hole is to ask questions, collaborate actively with the interviewer 
 </details>
 
 <details>
-  <summary><strong>📘 CHAPTER IV: Design A Rate Limiter</strong></summary>
+  <summary><strong>📘 CHAPTER IV: Design A Rate Limiter - (LATEST)</strong></summary>
 
 ---
 
